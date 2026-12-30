@@ -19,6 +19,8 @@
 - [看不見的風：沒量到的干擾因子，怎麼辦？](https://kiwi710680.github.io/unseen-wind/)
 - [借火：藥效有多少，是經過中介因子來的？](https://kiwi710680.github.io/borrowed-flame/)
 - [線是誰畫的：從資料找出因果圖](https://kiwi710680.github.io/who-drew-the-lines/)
+- [再撒一把：bootstrap 為什麼行得通](https://kiwi710680.github.io/one-more-handful/)
+- [拉一把：有人先過世，風險怎麼算？（競爭風險）](https://kiwi710680.github.io/empty-umbrella/)
 
 整個網頁就是一個 `index.html`，下載後離線也能開。需要支援 WebGL2 的瀏覽器才看得到完整畫面，建議用電腦看。
 
